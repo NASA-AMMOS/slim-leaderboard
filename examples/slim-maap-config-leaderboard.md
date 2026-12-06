@@ -33,6 +33,7 @@
 | [MAAP-project/maap-documentation-examples](https://github.com/MAAP-project/maap-documentation-examples) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/biomass-dashboard-datasets](https://github.com/MAAP-project/biomass-dashboard-datasets) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/biomass-earthdata-dashboard](https://github.com/MAAP-project/biomass-earthdata-dashboard) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [MAAP-project/maap-workspaces](https://github.com/MAAP-project/maap-workspaces) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/maap-hec-aws](https://github.com/MAAP-project/maap-hec-aws) | 🟢 | 🟠 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/maap-libs-jupyter-extension](https://github.com/MAAP-project/maap-libs-jupyter-extension) | 🟢 | 🟠 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🟣 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/user-workspace-management-jupyter-extension](https://github.com/MAAP-project/user-workspace-management-jupyter-extension) | 🟢 | 🟠 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -53,7 +54,6 @@
 | [MAAP-project/maap-edav-esa-front](https://github.com/MAAP-project/maap-edav-esa-front) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/dps-unit-test](https://github.com/MAAP-project/dps-unit-test) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/maap-edav-esa-back](https://github.com/MAAP-project/maap-edav-esa-back) | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
-| [MAAP-project/maap-workspaces](https://github.com/MAAP-project/maap-workspaces) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/umf-jupyter-extension](https://github.com/MAAP-project/umf-jupyter-extension) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/maap-wp-plugin](https://github.com/MAAP-project/maap-wp-plugin) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/research-deforestation-in-drc](https://github.com/MAAP-project/research-deforestation-in-drc) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -83,9 +83,9 @@
 
 | Metric | Value |
 | ------ | ----- |
-| Overall Best Practice Score (%) | 17.6 |
+| Overall Best Practice Score (%) | 17.7 |
 | License Score (%) | 93.3 |
-| Additional Documentation Score (%) | 48.0 |
+| Additional Documentation Score (%) | 49.3 |
 | Readme Score (%) | 44.0 |
 | Contributing Guide Score (%) | 20.3 |
 | Changelog Score (%) | 18.0 |
@@ -101,8 +101,8 @@
 | Repositories evaluated (count) | 75 |
 | Best practices checked (count) | 14 |
 | PARTIAL (count) | 66 |
-| YES (count) | 151 |
-| NO (count) | 830 |
+| YES (count) | 152 |
+| NO (count) | 829 |
 | PR (count) | 3 |
 
 
