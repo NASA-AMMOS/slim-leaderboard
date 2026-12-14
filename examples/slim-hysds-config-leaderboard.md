@@ -20,6 +20,7 @@
 | [hysds/hysds-quick-start](https://github.com/hysds/hysds-quick-start) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [hysds/hysds-job-cost-attribution](https://github.com/hysds/hysds-job-cost-attribution) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [hysds/hysds-llm-wiki](https://github.com/hysds/hysds-llm-wiki) | 🟢 | 🟠 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [hysds/hysds-volunteer-compute](https://github.com/hysds/hysds-volunteer-compute) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [hysds/sciflo](https://github.com/hysds/sciflo) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [hysds/figaro](https://github.com/hysds/figaro) | 🟢 | 🔴 | 🟣 | 🟣 | 🔴 | 🔴 | 🔴 | 🟣 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [hysds/grq2](https://github.com/hysds/grq2) | 🟢 | 🔴 | 🟣 | 🟣 | 🔴 | 🔴 | 🔴 | 🟣 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -89,26 +90,26 @@
 
 | Metric | Value |
 | ------ | ----- |
-| Overall Best Practice Score (%) | 14.4 |
-| License Score (%) | 76.8 |
-| Readme Score (%) | 44.4 |
-| Additional Documentation Score (%) | 21.0 |
-| Contributing Guide Score (%) | 20.4 |
-| Changelog Score (%) | 17.0 |
-| Code of Conduct Score (%) | 13.9 |
+| Overall Best Practice Score (%) | 14.5 |
+| License Score (%) | 77.1 |
+| Readme Score (%) | 44.5 |
+| Additional Documentation Score (%) | 21.9 |
+| Contributing Guide Score (%) | 20.1 |
+| Changelog Score (%) | 16.8 |
+| Code of Conduct Score (%) | 13.7 |
 | Issue Templates Score (%) | 4.9 |
-| PR Templates Score (%) | 2.5 |
+| PR Templates Score (%) | 2.4 |
 | Governance Model Score (%) | 1.2 |
 | GitHub: Vulnerability Alerts Score (%) | 0.0 |
 | GitHub: Code Scanning Alerts Score (%) | 0.0 |
 | GitHub: Secret Scanning Alerts Score (%) | 0.0 |
 | Secrets Detection Score (%) | 0.0 |
 | Continuous Testing Plan Score (%) | 0.0 |
-| Repositories evaluated (count) | 81 |
+| Repositories evaluated (count) | 82 |
 | Best practices checked (count) | 14 |
-| YES (count) | 97 |
-| NO (count) | 840 |
-| PARTIAL (count) | 70 |
+| YES (count) | 99 |
+| NO (count) | 851 |
+| PARTIAL (count) | 71 |
 | PR (count) | 127 |
 
 
