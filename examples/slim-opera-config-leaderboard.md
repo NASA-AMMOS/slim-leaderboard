@@ -44,7 +44,6 @@
 | [OPERA-Cal-Val/calval-DISP](https://github.com/OPERA-Cal-Val/calval-DISP) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [OPERA-Cal-Val/OPERA-ArcGIS-Toolbox](https://github.com/OPERA-Cal-Val/OPERA-ArcGIS-Toolbox) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [OPERA-Cal-Val/dswx-s1-workflow-pst](https://github.com/OPERA-Cal-Val/dswx-s1-workflow-pst) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
-| [OPERA-Cal-Val/disasters](https://github.com/OPERA-Cal-Val/disasters) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [OPERA-Cal-Val/dist-s1-validation](https://github.com/OPERA-Cal-Val/dist-s1-validation) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [OPERA-Cal-Val/opera-blog](https://github.com/OPERA-Cal-Val/opera-blog) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [OPERA-Cal-Val/disaster-alerts](https://github.com/OPERA-Cal-Val/disaster-alerts) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -88,13 +87,13 @@
 | Metric | Value |
 | ------ | ----- |
 | Overall Best Practice Score (%) | 17.1 |
-| License Score (%) | 82.3 |
-| Additional Documentation Score (%) | 48.1 |
+| License Score (%) | 82.0 |
+| Additional Documentation Score (%) | 47.4 |
 | Readme Score (%) | 46.8 |
-| Issue Templates Score (%) | 27.9 |
-| Changelog Score (%) | 15.5 |
-| Contributing Guide Score (%) | 7.6 |
-| PR Templates Score (%) | 7.6 |
+| Issue Templates Score (%) | 28.2 |
+| Changelog Score (%) | 15.7 |
+| Contributing Guide Score (%) | 7.7 |
+| PR Templates Score (%) | 7.7 |
 | Code of Conduct Score (%) | 1.3 |
 | Secrets Detection Score (%) | 1.3 |
 | Continuous Testing Plan Score (%) | 0.6 |
@@ -102,11 +101,11 @@
 | GitHub: Code Scanning Alerts Score (%) | 0.0 |
 | GitHub: Secret Scanning Alerts Score (%) | 0.0 |
 | Governance Model Score (%) | 0.0 |
-| Repositories evaluated (count) | 79 |
+| Repositories evaluated (count) | 78 |
 | Best practices checked (count) | 14 |
-| PARTIAL (count) | 75 |
-| YES (count) | 151 |
-| NO (count) | 879 |
+| PARTIAL (count) | 74 |
+| YES (count) | 149 |
+| NO (count) | 868 |
 | PR (count) | 1 |
 
 

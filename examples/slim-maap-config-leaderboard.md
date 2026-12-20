@@ -6,7 +6,6 @@
 | [MAAP-project/unity-sps-prototype](https://github.com/MAAP-project/unity-sps-prototype) | 🟢 | 🟠 | 🟢 | 🟢 | 🟢 | 🟢 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/maap-py](https://github.com/MAAP-project/maap-py) | 🟢 | 🟠 | 🟢 | 🟢 | 🔴 | 🔴 | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/maap-repo-template](https://github.com/MAAP-project/maap-repo-template) | 🟢 | 🟠 | 🟢 | 🟢 | 🔴 | 🔴 | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
-| [MAAP-project/gedi-calval-copc](https://github.com/MAAP-project/gedi-calval-copc) | 🟢 | 🟠 | 🟢 | 🟢 | 🟢 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/geotrees-demo](https://github.com/MAAP-project/geotrees-demo) | 🟢 | 🟠 | 🟢 | 🟢 | 🔴 | 🔴 | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/eclipse-che-devfile-registry](https://github.com/MAAP-project/eclipse-che-devfile-registry) | 🟢 | 🟠 | 🔴 | 🔴 | 🟢 | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/gedi-subsetter](https://github.com/MAAP-project/gedi-subsetter) | 🟢 | 🟠 | 🟢 | 🔴 | 🔴 | 🔴 | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -73,7 +72,7 @@
 | [MAAP-project/get-dem](https://github.com/MAAP-project/get-dem) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/maap-metrics-exporter](https://github.com/MAAP-project/maap-metrics-exporter) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/sardem-sarsen](https://github.com/MAAP-project/sardem-sarsen) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
-| [MAAP-project/ogc-app-pack-generator](https://github.com/MAAP-project/ogc-app-pack-generator) | 🟢 | 🟠 | 🟣 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [MAAP-project/ogc-app-pack-generator](https://github.com/MAAP-project/ogc-app-pack-generator) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/sar2-d2](https://github.com/MAAP-project/sar2-d2) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/dps-register-job](https://github.com/MAAP-project/dps-register-job) | 🔴 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [MAAP-project/icesat2-boreal-stac](https://github.com/MAAP-project/icesat2-boreal-stac) | 🔴 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -83,27 +82,27 @@
 
 | Metric | Value |
 | ------ | ----- |
-| Overall Best Practice Score (%) | 17.7 |
-| License Score (%) | 93.3 |
-| Additional Documentation Score (%) | 49.3 |
-| Readme Score (%) | 44.0 |
-| Contributing Guide Score (%) | 20.3 |
-| Changelog Score (%) | 18.0 |
-| Code of Conduct Score (%) | 9.3 |
-| Issue Templates Score (%) | 8.0 |
-| PR Templates Score (%) | 5.3 |
+| Overall Best Practice Score (%) | 17.4 |
+| License Score (%) | 93.2 |
+| Additional Documentation Score (%) | 50.0 |
+| Readme Score (%) | 43.9 |
+| Contributing Guide Score (%) | 18.9 |
+| Changelog Score (%) | 16.9 |
+| Code of Conduct Score (%) | 8.1 |
+| Issue Templates Score (%) | 6.8 |
+| PR Templates Score (%) | 5.4 |
 | GitHub: Vulnerability Alerts Score (%) | 0.0 |
 | GitHub: Code Scanning Alerts Score (%) | 0.0 |
 | GitHub: Secret Scanning Alerts Score (%) | 0.0 |
 | Secrets Detection Score (%) | 0.0 |
 | Governance Model Score (%) | 0.0 |
 | Continuous Testing Plan Score (%) | 0.0 |
-| Repositories evaluated (count) | 75 |
+| Repositories evaluated (count) | 74 |
 | Best practices checked (count) | 14 |
-| PARTIAL (count) | 66 |
-| YES (count) | 152 |
-| NO (count) | 829 |
-| PR (count) | 3 |
+| PARTIAL (count) | 65 |
+| YES (count) | 147 |
+| NO (count) | 822 |
+| PR (count) | 2 |
 
 
 # Repository Check Explanation
