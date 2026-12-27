@@ -24,6 +24,7 @@
 | [opera-adt/distmetrics](https://github.com/opera-adt/distmetrics) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [opera-adt/dist-s1-enumerator](https://github.com/opera-adt/dist-s1-enumerator) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [opera-adt/bowser](https://github.com/opera-adt/bowser) | 🟢 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [opera-adt/despeckler](https://github.com/opera-adt/despeckler) | 🟢 | 🟠 | 🔴 | 🔴 | 🟢 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [OPERA-Cal-Val/tile-mate](https://github.com/OPERA-Cal-Val/tile-mate) | 🟢 | 🟠 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [OPERA-Cal-Val/next_pass](https://github.com/OPERA-Cal-Val/next_pass) | 🟢 | 🟠 | 🟢 | 🔴 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [nasa/opera-sds-sys](https://github.com/nasa/opera-sds-sys) | 🟢 | 🟠 | 🔴 | 🔴 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -86,14 +87,14 @@
 
 | Metric | Value |
 | ------ | ----- |
-| Overall Best Practice Score (%) | 17.1 |
-| License Score (%) | 82.0 |
-| Additional Documentation Score (%) | 47.4 |
+| Overall Best Practice Score (%) | 17.2 |
+| License Score (%) | 82.3 |
+| Additional Documentation Score (%) | 48.1 |
 | Readme Score (%) | 46.8 |
-| Issue Templates Score (%) | 28.2 |
-| Changelog Score (%) | 15.7 |
-| Contributing Guide Score (%) | 7.7 |
-| PR Templates Score (%) | 7.7 |
+| Issue Templates Score (%) | 29.1 |
+| Changelog Score (%) | 15.5 |
+| Contributing Guide Score (%) | 7.6 |
+| PR Templates Score (%) | 7.6 |
 | Code of Conduct Score (%) | 1.3 |
 | Secrets Detection Score (%) | 1.3 |
 | Continuous Testing Plan Score (%) | 0.6 |
@@ -101,11 +102,11 @@
 | GitHub: Code Scanning Alerts Score (%) | 0.0 |
 | GitHub: Secret Scanning Alerts Score (%) | 0.0 |
 | Governance Model Score (%) | 0.0 |
-| Repositories evaluated (count) | 78 |
+| Repositories evaluated (count) | 79 |
 | Best practices checked (count) | 14 |
-| PARTIAL (count) | 74 |
-| YES (count) | 149 |
-| NO (count) | 868 |
+| PARTIAL (count) | 75 |
+| YES (count) | 152 |
+| NO (count) | 878 |
 | PR (count) | 1 |
 
 
